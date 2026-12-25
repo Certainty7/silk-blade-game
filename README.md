@@ -4,7 +4,9 @@ A dark 2D action-platformer. Your sister will not wake. A crimson thread leads o
 
 **[Play in the browser](https://certainty7.github.io/silk-blade-game/)** (Chrome on a computer) · **[Download for Windows](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
 
-![Silk Blade](title.png)
+[![The trailer of Silk Blade](trailer.webp)](https://certainty7.github.io/silk-blade-game/trailer/)
+
+**[▶ Watch the trailer](https://certainty7.github.io/silk-blade-game/trailer/)** (2:12, with sound)
 
 - Hard, fair fights and precise movement
 - Three of five acts, playable from start to end
@@ -25,6 +27,8 @@ A dark 2D action-platformer. Your sister will not wake. A crimson thread leads o
 لعبة أكشن ومنصات قاتمة ثنائية الأبعاد. أختك لا تستيقظ، ومن يدها المغلقة يخرج خيط قرمزي، فتتبعه.
 
 **[العب في المتصفح](https://certainty7.github.io/silk-blade-game/)** (كروم على الكمبيوتر) · **[حمّل نسخة ويندوز](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
+
+**[▶ شاهد التريلر](https://certainty7.github.io/silk-blade-game/trailer/)**
 
 - قتال صعب وعادل، وحركة دقيقة
 - ثلاثة فصول من خمسة، تُلعب من أولها إلى آخرها
