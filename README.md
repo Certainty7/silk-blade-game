@@ -4,6 +4,8 @@ A dark, melancholy 2D action-platformer for Windows. Your sister will not wake. 
 
 **[Download the game](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
 
+**[Play it in the browser](https://certainty7.github.io/silk-blade-game/)**: nothing to install. For Chrome on a computer, with a keyboard or a controller. Your progress stays in that browser; it does not move to the Windows game.
+
 ![The title screen](title.png)
 
 Three of five acts can be played from start to end. Acts IV and V are still to come.
@@ -101,6 +103,8 @@ Credits are in `CREDITS.txt` inside the ZIP.
 لعبة أكشن ومنصات ثنائية الأبعاد لويندوز، قاتمة وحزينة. أختك لا تستيقظ، ومن يدها المغلقة يخرج خيط قرمزي، فتتبعه.
 
 **[تحميل اللعبة](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
+
+**[العبها في المتصفح](https://certainty7.github.io/silk-blade-game/)** بلا تثبيت، في كروم على الكمبيوتر، بلوحة مفاتيح أو يد تحكم. يبقى تقدمك في ذلك المتصفح ولا ينتقل إلى نسخة ويندوز.
 
 فيها الآن ثلاثة فصول من خمسة، ويمكن لعبها من أولها إلى آخرها. الفصلان الرابع والخامس قادمان.
 
