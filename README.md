@@ -35,5 +35,3 @@ A dark 2D action-platformer. Your sister will not wake. A crimson thread leads o
 **على ويندوز:** فك ضغط الملف وشغّل `SilkBlade.exe`. يظهر تحذير أزرق لأن اللعبة غير موقّعة رقميًا: اختر **More info** ثم **Run anyway**.
 
 </div>
-
-— Certainty
