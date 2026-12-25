@@ -4,21 +4,19 @@ A dark 2D action-platformer. Your sister will not wake. A crimson thread leads o
 
 **[Play in the browser](https://certainty7.github.io/silk-blade-game/)** (Chrome on a computer) · **[Download for Windows](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
 
-<a href="https://certainty7.github.io/silk-blade-game/trailer/"><img src="trailer.webp" width="100%" alt="The trailer of Silk Blade"></a>
+<a href="https://certainty7.github.io/silk-blade-game/trailer/"><img src="images/trailer.webp" width="100%" alt="The trailer of Silk Blade"></a>
 
-**[▶ Watch the trailer](https://certainty7.github.io/silk-blade-game/trailer/)** (2:12, with sound)
+**[▶ Watch the trailer](https://certainty7.github.io/silk-blade-game/trailer/)**
 
 - Hard, fair fights and precise movement
 - Three of five acts, playable from start to end
 - English and Arabic
 
-![The Bell Town](act2-room.png)
+![The Bell Town](images/act2-room.png)
 
-![The White Dragon](act3-white-dragon.png)
+![The White Dragon](images/act3-white-dragon.png)
 
-**Windows:** extract the ZIP and run `SilkBlade.exe`. If a blue warning appears, choose **More info**, then **Run anyway**.
-
-**Controls:** `A` `D` move · `Space` jump · `J` slash · `K` dash · `L` heal · `E` interact. Controllers work too, and everything can be changed in the settings.
+**Windows:** extract the ZIP and run `SilkBlade.exe`. Windows shows a blue warning because the game is not digitally signed: choose **More info**, then **Run anyway**.
 
 <div dir="rtl">
 
@@ -34,7 +32,7 @@ A dark 2D action-platformer. Your sister will not wake. A crimson thread leads o
 - ثلاثة فصول من خمسة، تُلعب من أولها إلى آخرها
 - بالعربية والإنجليزية
 
-**على ويندوز:** فك ضغط الملف وشغّل `SilkBlade.exe`. إن ظهر تحذير أزرق، فاختر **More info** ثم **Run anyway**.
+**على ويندوز:** فك ضغط الملف وشغّل `SilkBlade.exe`. يظهر تحذير أزرق لأن اللعبة غير موقّعة رقميًا: اختر **More info** ثم **Run anyway**.
 
 </div>
 
