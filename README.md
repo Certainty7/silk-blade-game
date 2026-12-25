@@ -4,7 +4,7 @@ A dark 2D action-platformer. Your sister will not wake. A crimson thread leads o
 
 **[Play in the browser](https://certainty7.github.io/silk-blade-game/)** (Chrome on a computer) · **[Download for Windows](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
 
-[![The trailer of Silk Blade](trailer.webp)](https://certainty7.github.io/silk-blade-game/trailer/)
+<a href="https://certainty7.github.io/silk-blade-game/trailer/"><img src="trailer.webp" width="100%" alt="The trailer of Silk Blade"></a>
 
 **[▶ Watch the trailer](https://certainty7.github.io/silk-blade-game/trailer/)** (2:12, with sound)
 
