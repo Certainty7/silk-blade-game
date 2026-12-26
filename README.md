@@ -2,7 +2,7 @@
 
 A dark 2D action-platformer. Your sister will not wake, and a crimson thread leads out of her closed hand.
 
-**[Play in the browser](https://certainty7.github.io/silk-blade-game/)** · **[Download for Windows](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
+**[Play in the browser](https://certainty7.github.io/silk-blade-game/)** · **[Download for Windows](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)** · **[Watch the trailer](https://certainty7.github.io/silk-blade-game/trailer/)**
 
 <a href="https://certainty7.github.io/silk-blade-game/trailer/"><img src="images/trailer.webp" width="100%" alt="Watch the trailer of Silk Blade"></a>
 
@@ -20,7 +20,7 @@ Windows warns because the game is not signed: choose **More info**, then **Run a
 
 لعبة أكشن ومنصات قاتمة ثنائية الأبعاد. أختك لا تستيقظ، ومن يدها المغلقة يخرج خيط قرمزي.
 
-**[العب في المتصفح](https://certainty7.github.io/silk-blade-game/)** · **[حمّل نسخة ويندوز](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
+**[العب في المتصفح](https://certainty7.github.io/silk-blade-game/)** · **[حمّل نسخة ويندوز](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)** · **[شاهد التريلر](https://certainty7.github.io/silk-blade-game/trailer/)**
 
 ثلاثة فصول من خمسة، بالعربية والإنجليزية.
 
