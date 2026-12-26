@@ -1,37 +1,29 @@
 # Silk Blade
 
-A dark 2D action-platformer. Your sister will not wake. A crimson thread leads out of her closed hand, and you follow it.
+A dark 2D action-platformer. Your sister will not wake, and a crimson thread leads out of her closed hand.
 
 **[Play in the browser](https://certainty7.github.io/silk-blade-game/)** · **[Download for Windows](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
 
-<a href="https://certainty7.github.io/silk-blade-game/trailer/"><img src="images/trailer.webp" width="100%" alt="The trailer of Silk Blade"></a>
+<a href="https://certainty7.github.io/silk-blade-game/trailer/"><img src="images/trailer.webp" width="100%" alt="Watch the trailer of Silk Blade"></a>
 
-**[▶ Watch the trailer](https://certainty7.github.io/silk-blade-game/trailer/)**
-
-- Hard, fair fights and precise movement
-- Three of five acts, playable from start to end
-- English and Arabic
+Three of five acts, in English and Arabic.
 
 ![The Bell Town](images/act2-room.png)
 
 ![The White Dragon](images/act3-white-dragon.png)
 
-**Windows:** extract the ZIP and run `SilkBlade.exe`. Windows shows a blue warning because the game is not digitally signed: choose **More info**, then **Run anyway**.
+Windows warns because the game is not signed: choose **More info**, then **Run anyway**.
 
 <div dir="rtl">
 
 ## سيلك بليد
 
-لعبة أكشن ومنصات قاتمة ثنائية الأبعاد. أختك لا تستيقظ، ومن يدها المغلقة يخرج خيط قرمزي، فتتبعه.
+لعبة أكشن ومنصات قاتمة ثنائية الأبعاد. أختك لا تستيقظ، ومن يدها المغلقة يخرج خيط قرمزي.
 
 **[العب في المتصفح](https://certainty7.github.io/silk-blade-game/)** · **[حمّل نسخة ويندوز](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)**
 
-**[▶ شاهد التريلر](https://certainty7.github.io/silk-blade-game/trailer/)**
+ثلاثة فصول من خمسة، بالعربية والإنجليزية.
 
-- قتال صعب وعادل، وحركة دقيقة
-- ثلاثة فصول من خمسة، تُلعب من أولها إلى آخرها
-- بالعربية والإنجليزية
-
-**على ويندوز:** فك ضغط الملف وشغّل `SilkBlade.exe`. يظهر تحذير أزرق لأن اللعبة غير موقّعة رقميًا: اختر **More info** ثم **Run anyway**.
+يحذّرك ويندوز لأن اللعبة غير موقّعة: اختر **More info** ثم **Run anyway**.
 
 </div>
