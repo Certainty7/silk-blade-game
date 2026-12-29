@@ -6,7 +6,7 @@ A dark 2D action-platformer. Your sister will not wake, and a crimson thread lea
 
 <a href="https://certainty7.github.io/silk-blade-game/trailer/"><img src="images/trailer.webp" width="100%" alt="Watch the trailer of Silk Blade"></a>
 
-Four of five acts, in English and Arabic.
+All five acts, three endings and the epilogue, in English and Arabic.
 
 ![The Bell Town](images/act2-room.png)
 
@@ -22,7 +22,7 @@ Windows warns because the game is not signed: choose **More info**, then **Run a
 
 **[العب في المتصفح](https://certainty7.github.io/silk-blade-game/)** · **[حمّل نسخة ويندوز](https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip)** · **[شاهد التريلر](https://certainty7.github.io/silk-blade-game/trailer/)**
 
-أربعة فصول من خمسة، بالعربية والإنجليزية.
+الفصول الخمسة كاملة مع النهايات الثلاث والخاتمة، بالعربية والإنجليزية.
 
 يحذّرك ويندوز لأن اللعبة غير موقّعة: اختر **More info** ثم **Run anyway**.
 
