@@ -1,0 +1,81 @@
+SILK BLADE 1.0.0 - CREDITS
+
+Characters
+  Bringer of Death, by Clembod
+  Necromancer, by CreativeKind
+  Monsters Creatures Fantasy, by LuizMelo (CC0)
+  GothicVania Church, Patreon and townsfolk, by ansimuz (CC0)
+  OpenDuelyst, by Counterplay Games (CC0)
+
+World
+  GothicVania Church, Cemetery, Town and Patreon Collection, by ansimuz (CC0)
+  Pixel Fantasy Caves, by Szadi art
+  Bell, Frogatto & Friends, by Lost Pixel (CC-BY 3.0)
+  Gothic RPG Furniture, by Xenophero (credit required)
+
+Interface
+  Input Prompts, by Kenney (CC0)
+  Weather and dust, by SpritePilot (CC0)
+
+Sound
+  20 Sword Sound Effects, by StarNinjas (CC0)
+  Swishes Sound Pack, by artisticdude (CC0)
+  Impact Sounds, RPG Audio and Interface Sounds, by Kenney (CC0)
+
+  The sea, the ship and the duels of Act III are cut from these recordings (all CC0):
+  From freesound.org: Vrymaa, peridactyloptrix, odilonmarcenaro, DarkShroom,
+  TSP-Talk, Alex_hears_things, Sonicquinn, florianreichelt, Hitrison, qubodup,
+  kyles, xkeril, IENBA, AlecCorday, Sadiquecat, j1987, zembacraftworks,
+  CheatinSloth, harrisonlace, ValentinPetiteau, greenlinker, Chilsville,
+  Breviceps, SamsCollegeAccount, yatoimtop, 999999990, 2create, AudioPapkin,
+  alegemaate, EricsSoundschmiede, wwstudioswastaken, Wagna, SamsterBirdies,
+  rsellick, matthewHoldenSound, BonnyOrbit, kkenny101, mario1298, LadyCailin,
+  happy_boozer, Alexbuk, abstraktgeneriert, coolernow123, lawrencefish,
+  Filmscore and CVLTIV8R.
+  From opengameart.org: Department64 (Tree Creaking), Tsorthan Grove (Storm
+  Arwen 2022), qubodup (different steps on wood and gravel), rubberduck (100 CC0
+  SFX #2, 100 CC0 metal and wood SFX, 80 CC0 RPG SFX, 75 CC0 breaking, falling
+  and hit SFX), artisticdude (RPG Sound Pack), StarNinjas (4 Metal Dings, 10 Book
+  Page Flips), Chris_M (Ice breaking) and the recording Dragon Flap.
+
+  The bells, clocks, lanterns and voices of Act II were made for this game.
+
+  The garden, snow house and clear-day yard sounds of Act IV are cut from CC0
+  recordings: Joseph Sardin (bigsoundbank.com), Versilian Studios (VCSL and
+  VSCO 2 CE) and the Red Library collection (archive.org).
+
+  The library sounds of Act V are cut from CC0 recordings from freesound.org:
+  raubana, jimmefer, bbrocer, Vrymaa, Trancox, shelbyshark, diluent_, Breviceps,
+  SlavicMagic, Qvantor, edschaefer, Nox_Sound, Frank1100, SpaceJoe, qubodup,
+  strongbot, AuDRoger, kyles, Abir19, ThabzMalik, decacis and LisadiKaprio.
+
+Music
+  Dark Shrine (loop), by qubodup and yd (CC0)
+  Cathedral in the forest, by congusbongus (CC0)
+  Boss Battle Music, by Juhani Junkala / SubspaceAudio (CC0)
+  Dark Cavern Ambient 002, by Paul Wortmann (CC0)
+  Lullaby and Magic Tales, by Kim Lightyear (CC-BY 3.0)
+    Edited into loops. opengameart.org/content/lullaby and opengameart.org/content/magic-tales-set
+    creativecommons.org/licenses/by/3.0
+  Memories Of Stone, The Long Dark, Permafrost, Incantation, Victor Lux, Juggernaut and The Restoration (Monomyth), by Scott Buckley (CC-BY 4.0)
+    www.scottbuckley.com.au - edited into seamless loops.
+    creativecommons.org/licenses/by/4.0
+  A Dragon's Lullaby, by Scott Buckley (CC-BY 4.0), www.scottbuckley.com.au
+    Edited into a seamless loop; creativecommons.org/licenses/by/4.0
+  Gone Beyond, by Kevin MacLeod (incompetech.com, CC-BY 4.0)
+    Edited into a seamless loop; creativecommons.org/licenses/by/4.0
+  In This Moment, Unraveling, Song Of The Forge, Phoenix (2026) and The Long Way Home, by Scott Buckley (CC-BY 4.0)
+    www.scottbuckley.com.au - edited into seamless loops.
+    creativecommons.org/licenses/by/4.0
+  The Bindery loop of Act V was made for this game from CC0 recordings.
+
+Fonts
+  Jacquard 24, Jacquard 12 and Jersey 10,
+  Copyright 2023 The Soft Type Project Authors, SIL Open Font License 1.1.
+  Handjet, Copyright 2018 The Handjet Project Authors, SIL Open Font License 1.1.
+  The licence texts are in the files ending in -OFL.txt.
+
+Engine
+  Godot Engine, https://godotengine.org/license
+
+The art and sound in this game may not be taken out of it and passed on.
