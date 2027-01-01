@@ -22,16 +22,16 @@
   <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/instrument-sans-latin-wght-normal-C3if3YWj.woff2">
   <link rel="preload" as="image" href="../assets/title_sky-CCT-SVdP.webp" fetchpriority="high">
   <script>document.documentElement.classList.add('js','intro');setTimeout(()=>document.documentElement.classList.remove('intro'),4000)</script>
-  <script type="module" crossorigin src="../assets/copy-jviSqesy.js"></script>
-  <script type="module" crossorigin src="../assets/main-3feCm2qV.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/copy-DIicKq1x.css">
+  <script type="module" crossorigin src="../assets/copy-D_hOpuLH.js"></script>
+  <script type="module" crossorigin src="../assets/main-Ck4vcJZv.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/copy-CuhV1XsG.css">
 </head>
 <body>
   <canvas id="veil" aria-hidden="true"></canvas>
   <header class="bar">
     <a class="wordmark" href="#top" lang="en" dir="ltr"><svg class="emblem" viewBox="0 0 32 32" aria-hidden="true"><path class="needle" d="M4 28 24.6 7.4M24.6 7.4c-1.6-1.6-1.2-3.6.4-4.4s3.6 0 4 1.6-.6 3.6-2.4 3.4z"/><path class="silk" d="M26 5C16 2 8 6 12 13s13 5 10 11-10 4-13 4"/></svg>Silk Blade</a>
     <nav aria-label="Sections">
-      <a href="#craft">The loom</a>
+      <a href="#craft">The Loom</a>
       <a href="#gate">The gate</a>
       <a href="#guardians">Guardians</a>
       <a href="#sisters">Two sisters</a>
@@ -52,7 +52,7 @@
         <p class="lead">A crimson thread leads out of her closed hand, and you follow it.</p>
         <div class="doors">
           <a class="btn btn-play" data-play href="https://certainty7.github.io/silk-blade-game/play/" data-fallback="https://certainty7.github.io/silk-blade-game/">Play in the browser</a>
-          <a class="btn" href="https://github.com/Certainty7/silk-blade-game/releases/latest">Download for Windows</a>
+          <a class="btn" data-download href="https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip" download="SilkBlade.zip">Download for Windows</a>
         </div>
         <p class="note">The game is not signed, so Windows will warn you: choose <b>More info</b>, then <b>Run anyway</b>.</p>
         <a class="film-link" href="#trailer">Watch the trailer</a>
@@ -72,8 +72,8 @@
         </div>
       </div>
       <div class="verbs">
-        <button type="button" class="verb" data-verb="pogo" data-say="Strike downward in the air, and bounce off whatever the blade meets." aria-keyshortcuts="1">
-          <span class="medal"><i class="icon icon-pogo"></i></span><span class="verb-name">Pogo Slash</span><kbd aria-hidden="true">1</kbd>
+        <button type="button" class="verb" data-verb="pogo" data-say="Slash downward in midair, and bounce off whatever the blade meets." aria-keyshortcuts="1">
+          <span class="medal"><i class="icon icon-pogo"></i></span><span class="verb-name">Pogo</span><kbd aria-hidden="true">1</kbd>
         </button>
         <button type="button" class="verb" data-verb="slip" data-say="Dash through a blow just as it lands. The spool fills, and silk binds the wound." aria-keyshortcuts="2">
           <span class="medal"><i class="icon icon-slip"></i></span><span class="verb-name">Slip and Bind</span><kbd aria-hidden="true">2</kbd>
@@ -81,7 +81,7 @@
         <button type="button" class="verb" data-verb="bell" data-say="One toll and the ledges turn: the solid ones go hollow, the hollow ones solid." aria-keyshortcuts="3">
           <span class="medal"><i class="icon icon-bell"></i></span><span class="verb-name">Toll the Bell</span><kbd aria-hidden="true">3</kbd>
         </button>
-        <button type="button" class="verb" data-verb="gravity" data-say="Strike the eye, and the whole room turns over." aria-keyshortcuts="4">
+        <button type="button" class="verb" data-verb="gravity" data-say="Slash the eye, and the whole room turns over." aria-keyshortcuts="4">
           <span class="medal"><i class="icon icon-gravity"></i></span><span class="verb-name">Gravity Seal</span><kbd aria-hidden="true">4</kbd>
         </button>
       </div>
@@ -89,8 +89,8 @@
 
     <section class="gate" id="gate" data-fog=".6" data-ember="1">
       <div class="stage">
-        <div class="arena"><img src="../assets/arena_behind_gate-BYH1--AU.webp" width="2560" height="1440" alt="" decoding="async" loading="lazy"><div class="haze"></div></div>
-        <div class="hall"><img src="../assets/gate_corridor-BWUM0GnI.webp" width="2560" height="1440" alt="" decoding="async" loading="lazy"><img src="../assets/gate_doorway_crop-Ch--EGMV.webp" width="1344" height="756" alt="" decoding="async" loading="lazy"><canvas aria-hidden="true"></canvas></div>
+        <img src="../assets/row_far-VgZPeGe5.webp" width="960" height="360" alt="" decoding="async" loading="lazy">
+        <canvas aria-hidden="true"></canvas>
       </div>
       <div class="stage words">
         <div class="caption" data-when="hall"><h2>The Weaver’s Library</h2><p>Every book in it was somebody.</p></div>
@@ -104,7 +104,7 @@
       </div>
       <div class="stage words">
         <div class="roll">
-          <header class="head"><h2>Five guardians</h2><p>One waits in every act. Strike a plinth, and its guardian strikes back.</p></header>
+          <header class="head"><h2>Five guardians</h2><p>One from every act. Strike a plinth, and its guardian strikes back.</p></header>
           <ol>
             <li><button type="button" class="epitaph" data-guardian="0">
               <span class="act-no">Act I</span><strong>The Nightborne</strong><span class="epithet">First Blade of the Warden</span>
@@ -164,7 +164,7 @@
           <article class="wing wing-maren" data-sister="maren">
             <div class="mirror"><canvas aria-hidden="true"></canvas><i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i></div>
             <h3>Maren</h3>
-            <p class="line">Asleep since the first snow, one hand closed around a thread. In Act IV you play her.</p>
+            <p class="line">Asleep since the first snow, one hand closed around a thread. In Act IV you play as her.</p>
             <div class="faces" role="group" aria-label="Outfits, Maren">
               <button type="button" data-look="1" aria-pressed="false" aria-label="Maren, Winter Sovereign"><img src="../assets/face_maren_sovereign-CFS8eTHY.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
               <button type="button" data-look="3" aria-pressed="false" aria-label="Maren, Porcelain Empress"><img src="../assets/face_maren_empress-v3gBaWHx.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
@@ -264,7 +264,7 @@
     <section class="trailer" id="trailer" data-fog=".3" data-ember=".3">
       <header class="head"><h2>The trailer</h2><p>From the valley of Saint Orrel to the Weaver’s Library.</p></header>
       <div class="screen">
-        <a class="poster" href="https://certainty7.github.io/silk-blade-game/trailer/" data-film="https://certainty7.github.io/silk-blade-game/trailer/trailer.mp4" aria-label="Watch the trailer"><img src="../assets/trailer_poster-C--K626I.webp" width="1344" height="756" alt="" decoding="async" loading="lazy"><span class="emblem-play"><svg viewBox="0 0 96 96" aria-hidden="true"><path class="ring" d="M48 3 93 48 48 93 3 48Z"/><path class="ring in" d="M48 12 84 48 48 84 12 48Z"/><path class="go" d="M40 32 64 48 40 64Z"/></svg></span></a><i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i>
+        <a class="poster" href="https://certainty7.github.io/silk-blade-game/trailer/" data-film="https://certainty7.github.io/silk-blade-game/trailer/trailer.mp4" aria-label="Watch the trailer"><img src="../assets/trailer_poster-CSIcgNpV.webp" width="1280" height="720" alt="" decoding="async" loading="lazy"><span class="emblem-play"><svg viewBox="0 0 96 96" aria-hidden="true"><path class="ring" d="M48 3 93 48 48 93 3 48Z"/><path class="ring in" d="M48 12 84 48 48 84 12 48Z"/><path class="go" d="M40 32 64 48 40 64Z"/></svg></span></a><i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i>
       </div>
       <a class="film-link" href="https://certainty7.github.io/silk-blade-game/trailer/">Open the trailer on its own page</a>
       <dialog class="lightbox" aria-label="The trailer"><button type="button" class="shut">Close</button></dialog>
@@ -278,12 +278,12 @@
         <p class="lead">Someone has the other end.</p>
         <div class="doors">
           <a class="btn btn-play" data-play href="https://certainty7.github.io/silk-blade-game/play/" data-fallback="https://certainty7.github.io/silk-blade-game/">Play in the browser</a>
-          <a class="btn" href="https://github.com/Certainty7/silk-blade-game/releases/latest">Download for Windows</a>
+          <a class="btn" data-download href="https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip" download="SilkBlade.zip">Download for Windows</a>
         </div>
         <p class="note">The game is not signed, so Windows will warn you: choose <b>More info</b>, then <b>Run anyway</b>.</p>
         <p class="facts">All five acts, three endings and the epilogue, in English and Arabic.</p>
       </div>
-      <footer><span lang="en" dir="ltr">Silk Blade</span><a href="https://certainty7.github.io/silk-blade-game/CREDITS.txt">Credits</a><a href="https://github.com/Certainty7/silk-blade-game/releases">Releases</a></footer>
+      <footer><span lang="en" dir="ltr">Silk Blade</span><a href="https://certainty7.github.io/silk-blade-game/CREDITS.txt">Credits</a></footer>
     </section>
   </main>
 </body>
