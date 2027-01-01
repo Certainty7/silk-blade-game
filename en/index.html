@@ -22,9 +22,9 @@
   <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/instrument-sans-latin-wght-normal-C3if3YWj.woff2">
   <link rel="preload" as="image" href="../assets/title_sky-CCT-SVdP.webp" fetchpriority="high">
   <script>document.documentElement.classList.add('js','intro');setTimeout(()=>document.documentElement.classList.remove('intro'),4000)</script>
-  <script type="module" crossorigin src="../assets/copy-D_hOpuLH.js"></script>
-  <script type="module" crossorigin src="../assets/main-Ck4vcJZv.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/copy-CuhV1XsG.css">
+  <script type="module" crossorigin src="../assets/copy-CaKnRi4-.js"></script>
+  <script type="module" crossorigin src="../assets/main-B0e_r6O1.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/copy-BH3pmg_n.css">
 </head>
 <body>
   <canvas id="veil" aria-hidden="true"></canvas>
@@ -72,16 +72,16 @@
         </div>
       </div>
       <div class="verbs">
-        <button type="button" class="verb" data-verb="pogo" data-say="Slash downward in midair, and bounce off whatever the blade meets." aria-keyshortcuts="1">
+        <button type="button" class="verb" data-verb="pogo" data-say="Slash downward in midair, and bounce off whatever the blade meets." aria-pressed="false" aria-keyshortcuts="1">
           <span class="medal"><i class="icon icon-pogo"></i></span><span class="verb-name">Pogo</span><kbd aria-hidden="true">1</kbd>
         </button>
-        <button type="button" class="verb" data-verb="slip" data-say="Dash through a blow just as it lands. The spool fills, and silk binds the wound." aria-keyshortcuts="2">
+        <button type="button" class="verb" data-verb="slip" data-say="Dash through a blow just as it lands. The spool fills, and silk binds the wound." aria-pressed="false" aria-keyshortcuts="2">
           <span class="medal"><i class="icon icon-slip"></i></span><span class="verb-name">Slip and Bind</span><kbd aria-hidden="true">2</kbd>
         </button>
-        <button type="button" class="verb" data-verb="bell" data-say="One toll and the ledges turn: the solid ones go hollow, the hollow ones solid." aria-keyshortcuts="3">
+        <button type="button" class="verb" data-verb="bell" data-say="One toll and the ledges turn: the solid ones go hollow, the hollow ones solid." aria-pressed="false" aria-keyshortcuts="3">
           <span class="medal"><i class="icon icon-bell"></i></span><span class="verb-name">Toll the Bell</span><kbd aria-hidden="true">3</kbd>
         </button>
-        <button type="button" class="verb" data-verb="gravity" data-say="Slash the eye, and the whole room turns over." aria-keyshortcuts="4">
+        <button type="button" class="verb" data-verb="gravity" data-say="Slash the eye, and the whole room turns over." aria-pressed="false" aria-keyshortcuts="4">
           <span class="medal"><i class="icon icon-gravity"></i></span><span class="verb-name">Gravity Seal</span><kbd aria-hidden="true">4</kbd>
         </button>
       </div>
@@ -176,53 +176,75 @@
 
     <section class="acts" id="acts" data-fog=".25" data-ember=".4">
       <div class="stage">
-        <header class="head"><h2>Five acts and an epilogue</h2></header>
+        <header class="head">
+          <button type="button" class="turn" data-turn="-1" aria-label="Previous act"></button>
+          <h2>Five acts and an epilogue</h2>
+          <button type="button" class="turn" data-turn="1" aria-label="Next act"></button>
+        </header>
         <div class="strip"><ol>
           <li class="act wide">
             <div class="act-art"><img src="../assets/act1-D7q_lQgu.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">Act I</p><h3>The Valley of Saint Orrel</h3>
+                <p class="act-line">Every life was a thread, and one Loom kept them all.</p>
+                <p class="rule"><i></i>The Loom</p>
+              </div>
               <img src="../assets/chip_valley-DBicMO_-.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">Act I</p><h3>The Valley of Saint Orrel</h3><p class="act-line">Every life was a thread, and one Loom kept them all.</p></div>
-              <p class="rule"><i></i>The Loom</p>
             </div>
           </li>
           <li class="act wide">
             <div class="act-art"><img src="../assets/act2-DMsNwQ9-.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">Act II</p><h3>The Town Before Six</h3>
+                <p class="act-line">She went up the tower, and held the hammer still.</p>
+                <p class="rule"><i></i>Bell Toll</p>
+              </div>
               <img src="../assets/chip_bell_town-DAXHK8n5.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">Act II</p><h3>The Town Before Six</h3><p class="act-line">She went up the tower, and held the hammer still.</p></div>
-              <p class="rule"><i></i>Bell Toll</p>
             </div>
           </li>
           <li class="act tall">
             <div class="act-art"><img src="../assets/act3-DOEf6mym.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">Act III</p><h3>The Sea That Went Out</h3>
+                <p class="act-line">It has been evening ever since.</p>
+                <p class="rule"><i></i>Sea Currents</p>
+              </div>
               <img src="../assets/chip_dry_sea-DE4wUoGG.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">Act III</p><h3>The Sea That Went Out</h3><p class="act-line">It has been evening ever since.</p></div>
-              <p class="rule"><i></i>Sea Currents</p>
             </div>
           </li>
           <li class="act wide">
             <div class="act-art"><img src="../assets/act4-20v8oJaK.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">Act IV</p><h3>The Garden Without Wind</h3>
+                <p class="act-line">Nothing in the garden is lost.</p>
+                <p class="rule"><i></i>Maren’s Dream</p>
+              </div>
               <img src="../assets/chip_garden-ZyNczxph.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">Act IV</p><h3>The Garden Without Wind</h3><p class="act-line">Nothing in the garden is lost.</p></div>
-              <p class="rule"><i></i>Maren’s Dream</p>
             </div>
           </li>
           <li class="act tall">
-            <div class="act-art"><img src="../assets/act5-DBXfo5Ln.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-art"><img src="../assets/act5-B5Q1MP9p.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">Act V</p><h3>The Weaver’s Library</h3>
+                <p class="act-line">None of the books had a last page.</p>
+                <p class="rule"><i></i>Gravity Seals</p>
+              </div>
               <img src="../assets/chip_library-Cc3i_ivm.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">Act V</p><h3>The Weaver’s Library</h3><p class="act-line">None of the books had a last page.</p></div>
-              <p class="rule"><i></i>Gravity Seals</p>
             </div>
           </li>
           <li class="act tall">
             <div class="act-art"><img src="../assets/epilogue-DeUvcJ0Q.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
-              
-              <div><p class="act-no">Epilogue</p><p class="act-line">They all ask me whether it was gentle.</p></div>
+              <div class="act-copy">
+                <p class="act-no">Epilogue</p>
+                <p class="act-line">They all ask me whether it was gentle.</p>
+                
+              </div>
               
             </div>
           </li>

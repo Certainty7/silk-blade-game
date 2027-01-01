@@ -23,9 +23,9 @@
   <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/ibm-plex-sans-arabic-arabic-400-normal-DUqkFsRK.woff2">
   <link rel="preload" as="image" href="../assets/title_sky-CCT-SVdP.webp" fetchpriority="high">
   <script>document.documentElement.classList.add('js','intro');setTimeout(()=>document.documentElement.classList.remove('intro'),4000)</script>
-  <script type="module" crossorigin src="../assets/copy-D_hOpuLH.js"></script>
-  <script type="module" crossorigin src="../assets/main-Ck4vcJZv.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/copy-CuhV1XsG.css">
+  <script type="module" crossorigin src="../assets/copy-CaKnRi4-.js"></script>
+  <script type="module" crossorigin src="../assets/main-B0e_r6O1.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/copy-BH3pmg_n.css">
 </head>
 <body>
   <canvas id="veil" aria-hidden="true"></canvas>
@@ -73,16 +73,16 @@
         </div>
       </div>
       <div class="verbs">
-        <button type="button" class="verb" data-verb="pogo" data-say="اضرب إلى الأسفل وأنت في الهواء، ترتد عن كل ما يلمسه النصل." aria-keyshortcuts="1">
+        <button type="button" class="verb" data-verb="pogo" data-say="اضرب إلى الأسفل وأنت في الهواء، ترتد عن كل ما يلمسه النصل." aria-pressed="false" aria-keyshortcuts="1">
           <span class="medal"><i class="icon icon-pogo"></i></span><span class="verb-name">الارتداد</span><kbd aria-hidden="true">1</kbd>
         </button>
-        <button type="button" class="verb" data-verb="slip" data-say="اندفع عبر الضربة لحظة وقوعها، فتمتلئ البكرة ويضمد الحرير جرحك." aria-keyshortcuts="2">
+        <button type="button" class="verb" data-verb="slip" data-say="اندفع عبر الضربة لحظة وقوعها، فتمتلئ البكرة ويضمد الحرير جرحك." aria-pressed="false" aria-keyshortcuts="2">
           <span class="medal"><i class="icon icon-slip"></i></span><span class="verb-name">الانسلال والربط</span><kbd aria-hidden="true">2</kbd>
         </button>
-        <button type="button" class="verb" data-verb="bell" data-say="دقة واحدة تتبدل بها المنصات: يتلاشى ما كان صلبا، ويغدو الطيف صلبا." aria-keyshortcuts="3">
+        <button type="button" class="verb" data-verb="bell" data-say="دقة واحدة تتبدل بها المنصات: يتلاشى ما كان صلبا، ويغدو الطيف صلبا." aria-pressed="false" aria-keyshortcuts="3">
           <span class="medal"><i class="icon icon-bell"></i></span><span class="verb-name">دقة الجرس</span><kbd aria-hidden="true">3</kbd>
         </button>
-        <button type="button" class="verb" data-verb="gravity" data-say="اضرب العين، فتنقلب القاعة رأسا على عقب." aria-keyshortcuts="4">
+        <button type="button" class="verb" data-verb="gravity" data-say="اضرب العين، فتنقلب القاعة رأسا على عقب." aria-pressed="false" aria-keyshortcuts="4">
           <span class="medal"><i class="icon icon-gravity"></i></span><span class="verb-name">ختم الجاذبية</span><kbd aria-hidden="true">4</kbd>
         </button>
       </div>
@@ -177,53 +177,75 @@
 
     <section class="acts" id="acts" data-fog=".25" data-ember=".4">
       <div class="stage">
-        <header class="head"><h2>خمسة فصول وخاتمة</h2></header>
+        <header class="head">
+          <button type="button" class="turn" data-turn="-1" aria-label="الفصل السابق"></button>
+          <h2>خمسة فصول وخاتمة</h2>
+          <button type="button" class="turn" data-turn="1" aria-label="الفصل التالي"></button>
+        </header>
         <div class="strip"><ol>
           <li class="act wide">
             <div class="act-art"><img src="../assets/act1-D7q_lQgu.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">الفصل الأول</p><h3>وادي القديس أوريل</h3>
+                <p class="act-line">كانت كل حياة خيطا، وكان نول واحد يحفظها جميعا.</p>
+                <p class="rule"><i></i>النول</p>
+              </div>
               <img src="../assets/chip_valley-DBicMO_-.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">الفصل الأول</p><h3>وادي القديس أوريل</h3><p class="act-line">كانت كل حياة خيطا، وكان نول واحد يحفظها جميعا.</p></div>
-              <p class="rule"><i></i>النول</p>
             </div>
           </li>
           <li class="act wide">
             <div class="act-art"><img src="../assets/act2-DMsNwQ9-.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">الفصل الثاني</p><h3>البلدة قبل السادسة</h3>
+                <p class="act-line">صعدت البرج، وأمسكت المطرقة كي لا تدق.</p>
+                <p class="rule"><i></i>دقة الجرس</p>
+              </div>
               <img src="../assets/chip_bell_town-DAXHK8n5.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">الفصل الثاني</p><h3>البلدة قبل السادسة</h3><p class="act-line">صعدت البرج، وأمسكت المطرقة كي لا تدق.</p></div>
-              <p class="rule"><i></i>دقة الجرس</p>
             </div>
           </li>
           <li class="act tall">
             <div class="act-art"><img src="../assets/act3-DOEf6mym.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">الفصل الثالث</p><h3>البحر الذي انحسر</h3>
+                <p class="act-line">منذ ذلك الحين والوقت مساء.</p>
+                <p class="rule"><i></i>تيارات البحر</p>
+              </div>
               <img src="../assets/chip_dry_sea-DE4wUoGG.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">الفصل الثالث</p><h3>البحر الذي انحسر</h3><p class="act-line">منذ ذلك الحين والوقت مساء.</p></div>
-              <p class="rule"><i></i>تيارات البحر</p>
             </div>
           </li>
           <li class="act wide">
             <div class="act-art"><img src="../assets/act4-20v8oJaK.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">الفصل الرابع</p><h3>حديقة بلا ريح</h3>
+                <p class="act-line">لا يضيع شيء في الحديقة.</p>
+                <p class="rule"><i></i>حلم مارين</p>
+              </div>
               <img src="../assets/chip_garden-ZyNczxph.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">الفصل الرابع</p><h3>حديقة بلا ريح</h3><p class="act-line">لا يضيع شيء في الحديقة.</p></div>
-              <p class="rule"><i></i>حلم مارين</p>
             </div>
           </li>
           <li class="act tall">
-            <div class="act-art"><img src="../assets/act5-DBXfo5Ln.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-art"><img src="../assets/act5-B5Q1MP9p.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
+              <div class="act-copy">
+                <p class="act-no">الفصل الخامس</p><h3>مكتبة النساجة</h3>
+                <p class="act-line">لم يكن لأي كتاب فيها صفحة أخيرة.</p>
+                <p class="rule"><i></i>أختام الجاذبية</p>
+              </div>
               <img src="../assets/chip_library-Cc3i_ivm.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
-              <div><p class="act-no">الفصل الخامس</p><h3>مكتبة النساجة</h3><p class="act-line">لم يكن لأي كتاب فيها صفحة أخيرة.</p></div>
-              <p class="rule"><i></i>أختام الجاذبية</p>
             </div>
           </li>
           <li class="act tall">
             <div class="act-art"><img src="../assets/epilogue-DeUvcJ0Q.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
             <div class="act-text">
-              
-              <div><p class="act-no">الخاتمة</p><p class="act-line">كلهم يسألونني: هل مضى برفق؟</p></div>
+              <div class="act-copy">
+                <p class="act-no">الخاتمة</p>
+                <p class="act-line">كلهم يسألونني: هل مضى برفق؟</p>
+                
+              </div>
               
             </div>
           </li>
