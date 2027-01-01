@@ -79,3 +79,9 @@ Engine
   Godot Engine, https://godotengine.org/license
 
 The art and sound in this game may not be taken out of it and passed on.
+
+This website
+  Music: Echoes, by Scott Buckley (CC-BY 4.0)
+    www.scottbuckley.com.au/library/echoes/ - an excerpt, evened out and edited into a loop.
+    creativecommons.org/licenses/by/4.0
+  Sounds: the game's own, named above, newly mixed.
