@@ -1,35 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Silk Blade: Trailer</title>
-<meta name="description" content="The trailer of Silk Blade, a dark 2D action-platformer.">
-<meta property="og:type" content="video.other">
-<meta property="og:title" content="Silk Blade: Trailer">
-<meta property="og:description" content="Your sister will not wake. A crimson thread leads out of her closed hand.">
-<meta property="og:image" content="https://certainty7.github.io/silk-blade-game/trailer/poster.jpg">
-<meta property="og:video" content="https://certainty7.github.io/silk-blade-game/trailer/silk-blade.mp4">
-<link rel="icon" href="../index.icon.png">
-<style>
-@font-face { font-family: Jacquard; src: url(../Jacquard24-Regular.ttf); }
-* { box-sizing: border-box; margin: 0; }
-body { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px 16px; background: #0d0b22; color: #e9e4f5; font: 16px/1.5 system-ui, sans-serif; }
-h1 { font: 400 clamp(36px, 6vw, 60px)/1 Jacquard, serif; }
-video { width: min(100%, 1280px, calc((100vh - 250px) * 16 / 9)); min-width: min(100%, 320px); aspect-ratio: 16 / 9; background: #000; }
-nav { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-a { color: inherit; padding: 10px 18px; border: 1px solid #6d5f96; text-decoration: none; }
-a:hover, a:focus-visible { background: #7a1230; border-color: #c8405f; }
-.credits { border: 0; font-size: 13px; color: #a59dbd; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silk Blade: trailer</title>
+  <meta name="description" content="The trailer of Silk Blade. All five acts, three endings and the epilogue, in English and Arabic.">
+  <meta name="theme-color" content="#100d13">
+  <link rel="canonical" href="https://certainty7.github.io/silk-blade-game/trailer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Silk Blade">
+  <meta property="og:title" content="Silk Blade: trailer">
+  <meta property="og:description" content="The trailer of Silk Blade. All five acts, three endings and the epilogue, in English and Arabic.">
+  <meta property="og:url" content="https://certainty7.github.io/silk-blade-game/trailer/">
+  <meta property="og:image" content="https://certainty7.github.io/silk-blade-game/trailer/poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <script type="module" crossorigin src="../assets/index-B7XBf8bP.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/copy-jviSqesy.js">
+  <link rel="stylesheet" crossorigin href="../assets/copy-DIicKq1x.css">
 </head>
-<body>
-<h1>Silk Blade</h1>
-<video controls playsinline preload="metadata" poster="poster.jpg" src="silk-blade.mp4"></video>
-<nav>
-<a href="../">Play in the browser</a>
-<a href="https://github.com/Certainty7/silk-blade-game/releases/latest/download/SilkBlade.zip">Download for Windows</a>
-</nav>
-<a class="credits" href="../CREDITS.txt">Credits</a>
+<body class="watch">
+  <header>
+    <a class="back" href="../" data-text="back">Back to Silk Blade</a>
+    <button type="button" class="tongue" lang="ar">العربية</button>
+  </header>
+  <main>
+    <h1 data-text="title">The trailer</h1>
+    <!-- The film is published beside this page and is not part of the source. -->
+    <div class="gothic-frame">
+      <video  src="./trailer.mp4" poster="./poster.jpg" controls playsinline preload="none"></video>
+    </div>
+    <div class="doors">
+      <a class="btn btn-play" href="../play/" data-text="play">Play in the browser</a>
+      <a class="btn" href="https://github.com/Certainty7/silk-blade-game/releases/latest" data-text="download">Download for Windows</a>
+    </div>
+    <p class="note"><a href="../CREDITS.txt" data-text="credits">Credits</a></p>
+  </main>
 </body>
 </html>

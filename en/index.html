@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Silk Blade</title>
   <meta name="description" content="A dark 2D action-platformer. Your sister will not wake. A crimson thread leads out of her closed hand, and you follow it.">
-  <meta name="theme-color" content="#09080b">
+  <meta name="theme-color" content="#100d13">
   <link rel="canonical" href="https://certainty7.github.io/silk-blade-game/en/">
   <link rel="alternate" hreflang="en" href="https://certainty7.github.io/silk-blade-game/en/">
   <link rel="alternate" hreflang="ar" href="https://certainty7.github.io/silk-blade-game/ar/">
@@ -18,32 +18,36 @@
   <meta property="og:image" content="https://certainty7.github.io/silk-blade-game/preview.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../icon.png">
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/cormorant-garamond-latin-500-normal-DrxzzLG7.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/cormorant-garamond-latin-600-normal-B-Sl3rwT.woff2">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/instrument-sans-latin-wght-normal-C3if3YWj.woff2">
-  <link rel="preload" as="image" href="../assets/ysolde_obsidian-DLpqcrmk.webp">
+  <link rel="preload" as="image" href="../assets/title_sky-CCT-SVdP.webp" fetchpriority="high">
   <script>document.documentElement.classList.add('js','intro');setTimeout(()=>document.documentElement.classList.remove('intro'),4000)</script>
-  <script type="module" crossorigin src="../assets/main-BFxIO3mZ.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/main-P9eXPRCY.css">
+  <script type="module" crossorigin src="../assets/copy-jviSqesy.js"></script>
+  <script type="module" crossorigin src="../assets/main-3feCm2qV.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/copy-DIicKq1x.css">
 </head>
 <body>
   <canvas id="veil" aria-hidden="true"></canvas>
   <header class="bar">
     <a class="wordmark" href="#top" lang="en" dir="ltr"><svg class="emblem" viewBox="0 0 32 32" aria-hidden="true"><path class="needle" d="M4 28 24.6 7.4M24.6 7.4c-1.6-1.6-1.2-3.6.4-4.4s3.6 0 4 1.6-.6 3.6-2.4 3.4z"/><path class="silk" d="M26 5C16 2 8 6 12 13s13 5 10 11-10 4-13 4"/></svg>Silk Blade</a>
     <nav aria-label="Sections">
+      <a href="#craft">The loom</a>
       <a href="#gate">The gate</a>
+      <a href="#guardians">Guardians</a>
       <a href="#sisters">Two sisters</a>
       <a href="#acts">Five acts</a>
+      <a href="#shrine">The shrine</a>
       <a href="#trailer">Trailer</a>
     </nav>
     <a class="tongue" href="../ar/" lang="ar" hreflang="ar">العربية</a>
   </header>
   <main>
-    <section class="hero" id="top" data-fog=".9" data-ember=".8">
-      <div class="hero-figure"><img src="../assets/ysolde_obsidian-DLpqcrmk.webp" width="768" height="1152" alt="Ysolde" decoding="async" fetchpriority="high"></div>
-      <svg class="hero-thread" aria-hidden="true"><path class="thread"/><path class="blade"/></svg>
-      <div class="hero-text">
-        <p class="genre">A dark 2D action-platformer</p>
+    <section class="hero" id="top" data-fog=".55" data-ember=".7">
+      <div class="scenery"><canvas aria-hidden="true"></canvas></div>
+      <div class="crest">
+        <p class="genre"><i class="flourish"></i>A dark 2D action-platformer<i class="flourish turned"></i></p>
         <h1 lang="en" dir="ltr"><span class="ln">Silk</span> <span class="ln">Blade</span></h1>
+        <svg class="cut" aria-hidden="true"><path class="seam"/><path class="blade"/></svg>
         <p class="tag">Your sister will not wake.</p>
         <p class="lead">A crimson thread leads out of her closed hand, and you follow it.</p>
         <div class="doors">
@@ -51,138 +55,225 @@
           <a class="btn" href="https://github.com/Certainty7/silk-blade-game/releases/latest">Download for Windows</a>
         </div>
         <p class="note">The game is not signed, so Windows will warn you: choose <b>More info</b>, then <b>Run anyway</b>.</p>
+        <a class="film-link" href="#trailer">Watch the trailer</a>
       </div>
     </section>
 
-    <section class="gate" id="gate" data-fog=".7" data-ember="1.15">
-      <div class="stage stage-art">
-        <div class="arena"><img src="../assets/arena_behind_gate-CsoIxazj.webp" width="1344" height="756" alt="" decoding="async" loading="lazy"><div class="haze"></div></div>
-        <div class="hall"><img src="../assets/gate_corridor-BCqvSOlv.webp" width="1344" height="756" alt="" decoding="async" loading="lazy"><canvas aria-hidden="true"></canvas></div>
-        <div class="floor"></div>
+    <section class="craft" id="craft" data-fog=".25" data-ember=".5">
+      <div class="scenery"><canvas aria-hidden="true"></canvas></div>
+      <header class="head">
+        <h2>Strike the Loom</h2>
+        <p class="say" aria-live="polite">Four moves from the game. Try one. <span class="keys">Keys 1 to 4 work too.</span></p>
+      </header>
+      <div class="chamber">
+        <div class="hud" aria-hidden="true">
+          <div class="beads"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="spool"><i></i></div>
+        </div>
       </div>
-      <div class="stage stage-text">
+      <div class="verbs">
+        <button type="button" class="verb" data-verb="pogo" data-say="Strike downward in the air, and bounce off whatever the blade meets." aria-keyshortcuts="1">
+          <span class="medal"><i class="icon icon-pogo"></i></span><span class="verb-name">Pogo Slash</span><kbd aria-hidden="true">1</kbd>
+        </button>
+        <button type="button" class="verb" data-verb="slip" data-say="Dash through a blow just as it lands. The spool fills, and silk binds the wound." aria-keyshortcuts="2">
+          <span class="medal"><i class="icon icon-slip"></i></span><span class="verb-name">Slip and Bind</span><kbd aria-hidden="true">2</kbd>
+        </button>
+        <button type="button" class="verb" data-verb="bell" data-say="One toll and the ledges turn: the solid ones go hollow, the hollow ones solid." aria-keyshortcuts="3">
+          <span class="medal"><i class="icon icon-bell"></i></span><span class="verb-name">Toll the Bell</span><kbd aria-hidden="true">3</kbd>
+        </button>
+        <button type="button" class="verb" data-verb="gravity" data-say="Strike the eye, and the whole room turns over." aria-keyshortcuts="4">
+          <span class="medal"><i class="icon icon-gravity"></i></span><span class="verb-name">Gravity Seal</span><kbd aria-hidden="true">4</kbd>
+        </button>
+      </div>
+    </section>
+
+    <section class="gate" id="gate" data-fog=".6" data-ember="1">
+      <div class="stage">
+        <div class="arena"><img src="../assets/arena_behind_gate-BYH1--AU.webp" width="2560" height="1440" alt="" decoding="async" loading="lazy"><div class="haze"></div></div>
+        <div class="hall"><img src="../assets/gate_corridor-BWUM0GnI.webp" width="2560" height="1440" alt="" decoding="async" loading="lazy"><img src="../assets/gate_doorway_crop-Ch--EGMV.webp" width="1344" height="756" alt="" decoding="async" loading="lazy"><canvas aria-hidden="true"></canvas></div>
+      </div>
+      <div class="stage words">
         <div class="caption" data-when="hall"><h2>The Weaver’s Library</h2><p>Every book in it was somebody.</p></div>
         <div class="caption" data-when="arena"><h2>The Weaver</h2><p>Mother of Every Thread</p></div>
       </div>
     </section>
 
-    <section class="sisters" id="sisters" data-fog=".55" data-ember=".5">
-      <div class="stage stage-art">
-        <div class="plate">
-          <div class="plate-frame"></div>
-          <div class="plate-window">
-            <img src="../assets/ysolde_obsidian-DLpqcrmk.webp" width="768" height="1152" alt="Ysolde, Obsidian Sovereign" decoding="async" loading="lazy">
-            <img src="../assets/maren_sovereign-BIW9hzB-.webp" width="768" height="1152" alt="Maren, Winter Sovereign" decoding="async" loading="lazy">
-            <img src="../assets/ysolde_corsair-3TQCdK0C.webp" width="768" height="1152" alt="Ysolde, Salt-Sea Duelist" decoding="async" loading="lazy">
-            <img src="../assets/maren_empress-CthRsUkP.webp" width="768" height="1152" alt="Maren, Porcelain Empress" decoding="async" loading="lazy">
-            <img src="../assets/ysolde_moonlit-CXzKU6Co.webp" width="768" height="1152" alt="Ysolde, Moonlit Silk" decoding="async" loading="lazy">
-            <img src="../assets/maren_camellia-Zd0O76EE.webp" width="768" height="1152" alt="Maren, Midnight Camellia" decoding="async" loading="lazy">
-            <div class="half half-a"></div><div class="half half-b"></div>
-          </div>
-          <svg class="plate-cut" aria-hidden="true"><path class="blade"/></svg>
-        </div>
+    <section class="guardians" id="guardians" data-fog=".75" data-ember=".35">
+      <div class="stage">
+        <div class="scenery"><canvas aria-hidden="true"></canvas></div>
       </div>
-      <div class="stage stage-text">
-        <div class="sisters-text">
-          <header><h2>Two sisters</h2><p>Outfits are earned in play.</p></header>
-          <ol class="looks">
-            <li>
-              <h3>Ysolde</h3>
-              <p class="line">She binds her wounds with silk from her own hair, and goes on.</p>
-              <p class="look">Obsidian Sovereign</p>
-              <p class="hint">Defeat the Unstruck Hour in Act II.</p>
-            </li>
-            <li>
-              <h3>Maren</h3>
-              <p class="line">Asleep since the first snow, one hand closed around a thread. In Act IV you play her.</p>
-              <p class="look">Winter Sovereign</p>
-              <p class="hint">Defeat the Gardener, or clear the Quiet Table.</p>
-            </li>
-            <li>
-              <h3>Ysolde</h3>
-              <p class="line">She binds her wounds with silk from her own hair, and goes on.</p>
-              <p class="look">Salt-Sea Duelist</p>
-              <p class="hint">Defeat the White Dragon in Act III.</p>
-            </li>
-            <li>
-              <h3>Maren</h3>
-              <p class="line">Asleep since the first snow, one hand closed around a thread. In Act IV you play her.</p>
-              <p class="look">Porcelain Empress</p>
-              <p class="hint">Defeat the Sister Who Stays.</p>
-            </li>
-            <li>
-              <h3>Ysolde</h3>
-              <p class="line">She binds her wounds with silk from her own hair, and goes on.</p>
-              <p class="look">Moonlit Silk</p>
-              <p class="hint">Defeat the Weaver in Act V.</p>
-            </li>
-            <li>
-              <h3>Maren</h3>
-              <p class="line">Asleep since the first snow, one hand closed around a thread. In Act IV you play her.</p>
-              <p class="look">Midnight Camellia</p>
-              <p class="hint">Find the garden bench, or enter Act IV.</p>
-            </li>
+      <div class="stage words">
+        <div class="roll">
+          <header class="head"><h2>Five guardians</h2><p>One waits in every act. Strike a plinth, and its guardian strikes back.</p></header>
+          <ol>
+            <li><button type="button" class="epitaph" data-guardian="0">
+              <span class="act-no">Act I</span><strong>The Nightborne</strong><span class="epithet">First Blade of the Warden</span>
+            </button></li>
+            <li><button type="button" class="epitaph" data-guardian="1">
+              <span class="act-no">Act II</span><strong>The Unstruck Hour</strong><span class="epithet">She Who Waits at the Door</span>
+            </button></li>
+            <li><button type="button" class="epitaph" data-guardian="2">
+              <span class="act-no">Act III</span><strong>The Figurehead</strong><span class="epithet">She Who Saw</span>
+            </button></li>
+            <li><button type="button" class="epitaph" data-guardian="3">
+              <span class="act-no">Act IV</span><strong>The Sister Who Stays</strong><span class="epithet">She Has All the Time There Is</span>
+            </button></li>
+            <li><button type="button" class="epitaph" data-guardian="4">
+              <span class="act-no">Act V</span><strong>The Weaver</strong><span class="epithet">Mother of Every Thread</span>
+            </button></li>
           </ol>
-          <div class="faces" role="group" aria-label="Outfits">
-            <button type="button" aria-label="Ysolde, Obsidian Sovereign"><img src="../assets/face_ysolde_obsidian-DNdt2IeI.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
-            <button type="button" aria-label="Maren, Winter Sovereign"><img src="../assets/face_maren_sovereign-CFS8eTHY.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
-            <button type="button" aria-label="Ysolde, Salt-Sea Duelist"><img src="../assets/face_ysolde_corsair-058raJQ1.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
-            <button type="button" aria-label="Maren, Porcelain Empress"><img src="../assets/face_maren_empress-v3gBaWHx.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
-            <button type="button" aria-label="Ysolde, Moonlit Silk"><img src="../assets/face_ysolde_moonlit--MmDOOEo.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
-            <button type="button" aria-label="Maren, Midnight Camellia"><img src="../assets/face_maren_camellia-BBuE1RwP.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
-          </div>
         </div>
       </div>
     </section>
 
-    <section class="acts" id="acts" data-fog=".35" data-ember=".45">
-      <h2>Five acts and an epilogue</h2>
-      <svg class="acts-thread" aria-hidden="true"><path class="slack"/><path class="thread"/><path class="light"/></svg>
-      <article class="act act-act1">
-        <div class="act-text"><p class="act-no">Act I</p><h3>The Valley of Saint Orrel</h3><p class="act-line">Every life was a thread, and one Loom kept them all.</p></div>
-        <i class="knot" aria-hidden="true"></i>
-        <div class="act-art"><img src="../assets/act1-D7q_lQgu.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
-      </article>
-      <article class="act act-act2">
-        <div class="act-text"><p class="act-no">Act II</p><h3>The Town Before Six</h3><p class="act-line">She went up the tower, and held the hammer still.</p></div>
-        <i class="knot" aria-hidden="true"></i>
-        <div class="act-art"><img src="../assets/act2-DMsNwQ9-.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
-      </article>
-      <article class="act act-act3">
-        <div class="act-text"><p class="act-no">Act III</p><h3>The Sea That Went Out</h3><p class="act-line">It has been evening ever since.</p></div>
-        <i class="knot" aria-hidden="true"></i>
-        <div class="act-art"><img src="../assets/act3-DOEf6mym.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
-      </article>
-      <article class="act act-act4">
-        <div class="act-text"><p class="act-no">Act IV</p><h3>The Garden Without Wind</h3><p class="act-line">Nothing in the garden is lost.</p></div>
-        <i class="knot" aria-hidden="true"></i>
-        <div class="act-art"><img src="../assets/act4-20v8oJaK.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
-      </article>
-      <article class="act act-act5">
-        <div class="act-text"><p class="act-no">Act V</p><h3>The Weaver’s Library</h3><p class="act-line">None of the books had a last page.</p></div>
-        <i class="knot" aria-hidden="true"></i>
-        <div class="act-art"><img src="../assets/act5-DBXfo5Ln.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
-      </article>
-      <article class="act act-epilogue">
-        <div class="act-text"><h3>Epilogue</h3><p class="act-line">They all ask me whether it was gentle.</p></div>
-        <i class="knot" aria-hidden="true"></i>
-        <div class="act-art"><img src="../assets/epilogue-DeUvcJ0Q.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
-      </article>
+    <section class="sisters" id="sisters" data-fog=".4" data-ember=".35">
+      <div class="weft" aria-hidden="true"></div>
+      <header class="head"><h2>Two sisters</h2><p>Outfits are earned in play.</p></header>
+      <div class="wings">
+          <article class="wing wing-ysolde" data-sister="ysolde">
+            <div class="mirror"><canvas aria-hidden="true"></canvas><i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i></div>
+            <h3>Ysolde</h3>
+            <p class="line">She binds her wounds with silk from her own hair, and goes on.</p>
+            <div class="faces" role="group" aria-label="Outfits, Ysolde">
+              <button type="button" data-look="0" aria-pressed="true" aria-label="Ysolde, Obsidian Sovereign"><img src="../assets/face_ysolde_obsidian-DNdt2IeI.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
+              <button type="button" data-look="2" aria-pressed="false" aria-label="Ysolde, Salt-Sea Duelist"><img src="../assets/face_ysolde_corsair-058raJQ1.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
+              <button type="button" data-look="4" aria-pressed="false" aria-label="Ysolde, Moonlit Silk"><img src="../assets/face_ysolde_moonlit--MmDOOEo.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
+            </div>
+          </article>
+          <figure class="plate">
+            <div class="plate-window">
+              <img src="../assets/ysolde_obsidian-DLpqcrmk.webp" width="768" height="1152" alt="Ysolde, Obsidian Sovereign" decoding="async" loading="lazy" class="on">
+              <img src="../assets/maren_sovereign-BIW9hzB-.webp" width="768" height="1152" alt="Maren, Winter Sovereign" decoding="async" loading="lazy">
+              <img src="../assets/ysolde_corsair-3TQCdK0C.webp" width="768" height="1152" alt="Ysolde, Salt-Sea Duelist" decoding="async" loading="lazy">
+              <img src="../assets/maren_empress-CthRsUkP.webp" width="768" height="1152" alt="Maren, Porcelain Empress" decoding="async" loading="lazy">
+              <img src="../assets/ysolde_moonlit-CXzKU6Co.webp" width="768" height="1152" alt="Ysolde, Moonlit Silk" decoding="async" loading="lazy">
+              <img src="../assets/maren_camellia-Zd0O76EE.webp" width="768" height="1152" alt="Maren, Midnight Camellia" decoding="async" loading="lazy">
+              <canvas aria-hidden="true"></canvas>
+            </div>
+            <i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i>
+            <svg class="plate-cut" aria-hidden="true"><path class="blade"/></svg>
+            <figcaption aria-live="polite">
+              <div class="on"><p class="look">Obsidian Sovereign</p><p class="hint">Defeat the Unstruck Hour in Act II.</p></div>
+              <div><p class="look">Winter Sovereign</p><p class="hint">Defeat the Gardener, or clear the Quiet Table.</p></div>
+              <div><p class="look">Salt-Sea Duelist</p><p class="hint">Defeat the White Dragon in Act III.</p></div>
+              <div><p class="look">Porcelain Empress</p><p class="hint">Defeat the Sister Who Stays.</p></div>
+              <div><p class="look">Moonlit Silk</p><p class="hint">Defeat the Weaver in Act V.</p></div>
+              <div><p class="look">Midnight Camellia</p><p class="hint">Find the garden bench, or enter Act IV.</p></div>
+            </figcaption>
+          </figure>
+          <article class="wing wing-maren" data-sister="maren">
+            <div class="mirror"><canvas aria-hidden="true"></canvas><i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i></div>
+            <h3>Maren</h3>
+            <p class="line">Asleep since the first snow, one hand closed around a thread. In Act IV you play her.</p>
+            <div class="faces" role="group" aria-label="Outfits, Maren">
+              <button type="button" data-look="1" aria-pressed="false" aria-label="Maren, Winter Sovereign"><img src="../assets/face_maren_sovereign-CFS8eTHY.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
+              <button type="button" data-look="3" aria-pressed="false" aria-label="Maren, Porcelain Empress"><img src="../assets/face_maren_empress-v3gBaWHx.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
+              <button type="button" data-look="5" aria-pressed="false" aria-label="Maren, Midnight Camellia"><img src="../assets/face_maren_camellia-BBuE1RwP.webp" width="64" height="64" alt="" decoding="async" loading="lazy"></button>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="acts" id="acts" data-fog=".25" data-ember=".4">
+      <div class="stage">
+        <header class="head"><h2>Five acts and an epilogue</h2></header>
+        <div class="strip"><ol>
+          <li class="act wide">
+            <div class="act-art"><img src="../assets/act1-D7q_lQgu.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-text">
+              <img src="../assets/chip_valley-DBicMO_-.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
+              <div><p class="act-no">Act I</p><h3>The Valley of Saint Orrel</h3><p class="act-line">Every life was a thread, and one Loom kept them all.</p></div>
+              <p class="rule"><i></i>The Loom</p>
+            </div>
+          </li>
+          <li class="act wide">
+            <div class="act-art"><img src="../assets/act2-DMsNwQ9-.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-text">
+              <img src="../assets/chip_bell_town-DAXHK8n5.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
+              <div><p class="act-no">Act II</p><h3>The Town Before Six</h3><p class="act-line">She went up the tower, and held the hammer still.</p></div>
+              <p class="rule"><i></i>Bell Toll</p>
+            </div>
+          </li>
+          <li class="act tall">
+            <div class="act-art"><img src="../assets/act3-DOEf6mym.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-text">
+              <img src="../assets/chip_dry_sea-DE4wUoGG.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
+              <div><p class="act-no">Act III</p><h3>The Sea That Went Out</h3><p class="act-line">It has been evening ever since.</p></div>
+              <p class="rule"><i></i>Sea Currents</p>
+            </div>
+          </li>
+          <li class="act wide">
+            <div class="act-art"><img src="../assets/act4-20v8oJaK.webp" width="688" height="250" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-text">
+              <img src="../assets/chip_garden-ZyNczxph.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
+              <div><p class="act-no">Act IV</p><h3>The Garden Without Wind</h3><p class="act-line">Nothing in the garden is lost.</p></div>
+              <p class="rule"><i></i>Maren’s Dream</p>
+            </div>
+          </li>
+          <li class="act tall">
+            <div class="act-art"><img src="../assets/act5-DBXfo5Ln.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-text">
+              <img src="../assets/chip_library-Cc3i_ivm.webp" width="104" height="72" alt="" decoding="async" loading="lazy" class="seal">
+              <div><p class="act-no">Act V</p><h3>The Weaver’s Library</h3><p class="act-line">None of the books had a last page.</p></div>
+              <p class="rule"><i></i>Gravity Seals</p>
+            </div>
+          </li>
+          <li class="act tall">
+            <div class="act-art"><img src="../assets/epilogue-DeUvcJ0Q.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
+            <div class="act-text">
+              
+              <div><p class="act-no">Epilogue</p><p class="act-line">They all ask me whether it was gentle.</p></div>
+              
+            </div>
+          </li>
+        </ol></div>
+        <div class="rail" role="group" aria-label="Five acts and an epilogue"><i class="run"></i>
+          <button type="button" data-act="0" aria-label="Act I, The Valley of Saint Orrel"><i></i><span aria-hidden="true">I</span></button>
+          <button type="button" data-act="1" aria-label="Act II, The Town Before Six"><i></i><span aria-hidden="true">II</span></button>
+          <button type="button" data-act="2" aria-label="Act III, The Sea That Went Out"><i></i><span aria-hidden="true">III</span></button>
+          <button type="button" data-act="3" aria-label="Act IV, The Garden Without Wind"><i></i><span aria-hidden="true">IV</span></button>
+          <button type="button" data-act="4" aria-label="Act V, The Weaver’s Library"><i></i><span aria-hidden="true">V</span></button>
+          <button type="button" data-act="5" aria-label="Epilogue"><i></i><span aria-hidden="true">Epilogue</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="shrine" id="shrine" data-fog=".3" data-ember=".6">
+      <div class="scenery"><canvas aria-hidden="true"></canvas></div>
+      <header class="head"><h2>The Moth Peddler’s shrine</h2></header>
+      <div class="altar">
+        <blockquote class="banter" aria-live="polite"><p>A living face! Or near enough. I had begun to think the beads were only for counting.</p><cite>The Moth Peddler</cite></blockquote>
+        <button type="button" class="btn btn-play strike">Strike the shrine</button>
+      </div>
+      <div class="folio">
+        <ul class="clasps" aria-label="Charms found">
+          <li><button type="button" class="clasp" data-charm="red_knot" aria-label="Red Knot" disabled><i class="charm" style="--i:0"></i></button></li>
+          <li><button type="button" class="clasp" data-charm="lantern_moth" aria-label="Lantern Moth" disabled><i class="charm" style="--i:1"></i></button></li>
+          <li><button type="button" class="clasp" data-charm="mourning_bell" aria-label="Mourning Bell" disabled><i class="charm" style="--i:2"></i></button></li>
+          <li><button type="button" class="clasp" data-charm="salt_ring" aria-label="Salt Ring" disabled><i class="charm" style="--i:3"></i></button></li>
+          <li><button type="button" class="clasp" data-charm="bottled_fish" aria-label="Fish in a Bottle" disabled><i class="charm" style="--i:4"></i></button></li>
+          <li><button type="button" class="clasp" data-charm="needles_eye" aria-label="Needle's Eye" disabled><i class="charm" style="--i:5"></i></button></li>
+          <li><button type="button" class="clasp" data-charm="silk_cocoon" aria-label="Silk Cocoon" disabled><i class="charm" style="--i:6"></i></button></li>
+          <li><button type="button" class="clasp" data-charm="last_ember" aria-label="Last Ember" disabled><i class="charm" style="--i:7"></i></button></li>
+        </ul>
+        <div class="lore" aria-live="polite"><h3>Every blow shakes one charm loose.</h3><p></p><output>&#x2066;0 / 8&#x2069;</output></div>
+      </div>
+      <i class="charm flying" aria-hidden="true"></i>
     </section>
 
     <section class="trailer" id="trailer" data-fog=".3" data-ember=".3">
-      <a href="https://certainty7.github.io/silk-blade-game/trailer/">
-        <div class="trailer-text">
-          <h2>The trailer</h2>
-          <span class="btn">Watch the trailer</span>
-        </div>
-        <figure><img src="../assets/trailer-BCKb6bwn.webp" width="1280" height="720" alt="" decoding="async" loading="lazy"><figcaption>The Figurehead, She Who Saw</figcaption></figure>
-      </a>
+      <header class="head"><h2>The trailer</h2><p>From the valley of Saint Orrel to the Weaver’s Library.</p></header>
+      <div class="screen">
+        <a class="poster" href="https://certainty7.github.io/silk-blade-game/trailer/" data-film="https://certainty7.github.io/silk-blade-game/trailer/trailer.mp4" aria-label="Watch the trailer"><img src="../assets/trailer_poster-C--K626I.webp" width="1344" height="756" alt="" decoding="async" loading="lazy"><span class="emblem-play"><svg viewBox="0 0 96 96" aria-hidden="true"><path class="ring" d="M48 3 93 48 48 93 3 48Z"/><path class="ring in" d="M48 12 84 48 48 84 12 48Z"/><path class="go" d="M40 32 64 48 40 64Z"/></svg></span></a><i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i>
+      </div>
+      <a class="film-link" href="https://certainty7.github.io/silk-blade-game/trailer/">Open the trailer on its own page</a>
+      <dialog class="lightbox" aria-label="The trailer"><button type="button" class="shut">Close</button></dialog>
     </section>
 
-    <section class="end" id="end" data-fog=".5" data-ember=".7">
-      <div class="end-art"><img src="../assets/thread-Dp2senLj.webp" width="640" height="360" alt="" decoding="async" loading="lazy"></div>
+    <section class="end" id="end" data-fog=".4" data-ember=".8">
+      <div class="scenery"><canvas aria-hidden="true"></canvas></div>
       <div class="end-text">
+        <i class="divider" aria-hidden="true"></i>
         <h2>The thread holds.</h2>
         <p class="lead">Someone has the other end.</p>
         <div class="doors">
@@ -192,8 +283,8 @@
         <p class="note">The game is not signed, so Windows will warn you: choose <b>More info</b>, then <b>Run anyway</b>.</p>
         <p class="facts">All five acts, three endings and the epilogue, in English and Arabic.</p>
       </div>
+      <footer><span lang="en" dir="ltr">Silk Blade</span><a href="https://certainty7.github.io/silk-blade-game/CREDITS.txt">Credits</a><a href="https://github.com/Certainty7/silk-blade-game/releases">Releases</a></footer>
     </section>
   </main>
-  <footer><span lang="en" dir="ltr">Silk Blade</span><a href="https://certainty7.github.io/silk-blade-game/CREDITS.txt">Credits</a></footer>
 </body>
 </html>

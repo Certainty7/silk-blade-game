@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Silk Blade</title>
 <meta name="description" content="A dark 2D action-platformer in the browser. Your sister will not wake. A crimson thread leads out of her closed hand, and you follow it.">
-<meta name="theme-color" content="#0d0b22">
+<meta name="theme-color" content="#100d13">
 <link rel="canonical" href="https://certainty7.github.io/silk-blade-game/play/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Silk Blade">
 <meta property="og:title" content="Silk Blade">
-<meta property="og:description" content="A dark 2D action-platformer in the browser. Three acts, English and Arabic. For Chrome on a computer.">
+<meta property="og:description" content="A dark 2D action-platformer in the browser. All five acts, three endings and the epilogue, in English and Arabic. For Chrome on a computer.">
 <meta property="og:url" content="https://certainty7.github.io/silk-blade-game/play/">
 <meta property="og:image" content="https://certainty7.github.io/silk-blade-game/preview.jpg">
 <meta property="og:image:width" content="1200">
@@ -19,29 +19,29 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face { font-family: 'Title'; src: url('Jacquard24-Regular.ttf'); font-display: block; }
-html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0b22; overscroll-behavior: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #100d13; overscroll-behavior: none; }
 #canvas { display: block; width: 100vw; height: 100vh; outline: none; touch-action: none; }
 #status {
-	position: fixed; inset: 0; background: #0d0b22; color: #d9d2e6; cursor: default; user-select: none;
+	position: fixed; inset: 0; background: #100d13; color: #f1e7d6; cursor: default; user-select: none;
 	display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
 	font: clamp(16px, 1.15vw, 26px)/1.6 system-ui, 'Segoe UI', sans-serif; text-align: center; transition: opacity 0.25s;
 }
 #status h1 { margin: 0; font: 400 min(15vh, 13vw)/1.1 'Title', serif; }
 #status p { margin: 0; max-width: 34em; padding: 0 1em; }
-#status small { color: #9a91b5; font-size: 0.88em; }
+#status small { color: #b2a696; font-size: 0.88em; }
 #work { min-height: 84px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
-#bar { width: min(320px, 60vw); height: 2px; background: #2a2547; }
-#bar div { width: 0; height: 100%; background: #d9d2e6; }
+#bar { width: min(320px, 60vw); height: 2px; background: #2d2633; }
+#bar div { width: 0; height: 100%; background: #c81d35; }
 #notice { white-space: pre-line; }
 #notice:empty, #status [hidden] { display: none; }
 #doors { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 button {
-	font: inherit; color: inherit; background: none; border: 1px solid #6a5f94; padding: 8px 24px; cursor: pointer;
+	font: inherit; color: inherit; background: none; border: 1px solid #6f5f45; padding: 8px 24px; cursor: pointer;
 }
-button:hover, button:focus-visible { background: #2a2547; outline: none; border-color: #d9d2e6; }
+button:hover, button:focus-visible { background: #19141d; outline: none; border-color: #c9a66b; }
 #foot { position: absolute; bottom: 18px; inset-inline: 0; font-size: 0.88em; display: flex; flex-wrap: wrap; gap: 6px 26px; justify-content: center; }
-#foot a, #foot button { color: #9a91b5; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; }
-#foot a:hover, #foot button:hover, #foot :focus-visible { color: #d9d2e6; background: none; }
+#foot a, #foot button { color: #b2a696; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; }
+#foot a:hover, #foot button:hover, #foot :focus-visible { color: #f1e7d6; background: none; }
 </style>
 <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
@@ -64,6 +64,7 @@ button:hover, button:focus-visible { background: #2a2547; outline: none; border-
 	</div>
 	<p><small id="hint" data-text="keys"></small><br><small id="chrome" data-text="chrome" hidden></small></p>
 	<nav id="foot">
+		<a data-text="showcase" href="../"></a>
 		<a data-text="windows" href="https://github.com/Certainty7/silk-blade-game/releases/latest"></a>
 		<a data-text="credits" href="CREDITS.txt" target="_blank" rel="noopener"></a>
 		<button id="tongue"></button>
@@ -84,7 +85,7 @@ const WORDS = {
 		broken: 'The connection broke. What has arrived is kept.',
 		absent: 'This browser cannot run the game. Please open the page in Chrome on a computer.',
 		failed: 'The game could not start.',
-		windows: 'Download for Windows', credits: 'Credits', tongue: 'العربية',
+		showcase: 'Back to Silk Blade', windows: 'Download for Windows', credits: 'Credits', tongue: 'العربية',
 	},
 	ar: {
 		lead: 'أختك لا تستيقظ، ومن يدها المغلقة يخرج خيط قرمزي، فتتبعه.',
@@ -96,13 +97,15 @@ const WORDS = {
 		broken: 'انقطع الاتصال، وما وصل منها محفوظ.',
 		absent: 'لا يستطيع هذا المتصفح تشغيل اللعبة. افتح الصفحة في كروم على الكمبيوتر من فضلك.',
 		failed: 'تعذر بدء اللعبة.',
-		windows: 'حملها لويندوز', credits: 'الشكر والمصادر', tongue: 'English',
+		showcase: 'العودة إلى سيلك بليد', windows: 'حملها لويندوز', credits: 'الشكر والمصادر', tongue: 'English',
 	},
 };
 const status = document.getElementById('status');
 const bar = document.getElementById('bar');
 const part = (id) => document.getElementById(id);
-let tongue = /^ar/i.test(navigator.language) ? 'ar' : 'en';
+let tongue;
+try { tongue = localStorage.getItem('tongue'); } catch { /* storage may be refused */ }
+if (!WORDS[tongue]) tongue = /^ar/i.test(navigator.language) ? 'ar' : 'en';
 let said = '';
 
 function say(key, detail = '') {
@@ -118,6 +121,7 @@ function speak() {
 }
 part('tongue').onclick = () => {
 	tongue = tongue === 'ar' ? 'en' : 'ar';
+	try { localStorage.setItem('tongue', tongue); } catch { /* the page still changes */ }
 	speak();
 };
 part('chrome').hidden = !!navigator.userAgentData?.brands.some(({ brand }) => brand === 'Google Chrome');
@@ -515,4 +519,3 @@ if (!matchMedia('(any-hover: hover) and (any-pointer: fine)').matches) {
 </script>
 </body>
 </html>
-
